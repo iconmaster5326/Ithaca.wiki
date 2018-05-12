@@ -9,7 +9,7 @@ Welcome to the Ithaca wiki!
   * Pros: Powerful and expressive
   * Cons: Involves copying the entire stack in most cases (an expensive operation!)
 * File extension?
-  * `.lisp`/`.scm` - Traditional, generic Lisp/Scheme extension names
+  * `.lisp`/`.lsp`/`.scm` - Traditional, generic Lisp/Scheme extension names
   * `.ithaca` - A bit long, but unambigouous
   * `.ith` - Traditional 3-character extension
   * `.il` - Stands for Ithaca Lisp; a bit short but usable
